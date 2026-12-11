@@ -21,7 +21,7 @@ Modelos de sites e artes que desenvolvo:
 
 | Exemplo | Tipo |
 |---|---|
-| 📊 [FinWise](https://github.com/cristianocoelhodemelo-web/finwise) | Dashboard financeiro — [app no ar](https://insight-spend-safe.lovable.app) |
+| 📊 [FinWise](https://github.com/cristianocoelhodemelo-web/finwise) | Dashboard financeiro — [app no ar](https://finwise-cristiano.pages.dev) |
 | 🐾 PetShower | Site de pet shop |
 | 💇 Wellness Hair | Site de salão de beleza |
 | 📝 Blog Aney | Blog limpo e organizado |
